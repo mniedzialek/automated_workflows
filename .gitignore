@@ -1,0 +1,11 @@
+﻿**/state/
+**/data/
+**/cases/
+**/outputs/
+**/logs/
+**/.venv/
+**/__pycache__/
+**/.ipynb_checkpoints/
+*.sqlite
+*.tif
+*.jpg

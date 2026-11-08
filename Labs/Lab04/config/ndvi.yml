@@ -1,0 +1,15 @@
+database: C:\Autmoated_workflows\lab_2\Automated_Workflows-main\Automated_Workflows-main\Labs\Lab04\state\catalogue.sqlite
+science:
+  stage: ndvi_v1
+  grid_policy: require_match
+  scaling: asset_metadata
+  mask_policy: nodata_only
+  denominator_epsilon: 1.0e-06
+  min_valid_fraction: 0.1
+  calibration: null
+  inputs:
+    red: input-59c9437e300a3549f75913bc0b4eeace6430e4be531fe988dded691a43ee71db
+    nir: input-dcfea4a7d5a3e6efc655301bc757ff7fe2477914191628bd3c8b81aabf39292e
+runtime:
+  output_dir: C:\Autmoated_workflows\lab_2\Automated_Workflows-main\Automated_Workflows-main\Labs\Lab04\outputs
+  log_dir: C:\Autmoated_workflows\lab_2\Automated_Workflows-main\Automated_Workflows-main\Labs\Lab04\logs
