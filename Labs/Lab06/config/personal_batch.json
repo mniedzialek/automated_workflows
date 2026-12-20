@@ -1,0 +1,39 @@
+{
+  "database": "../work/personal/catalogue.sqlite",
+  "workspace": "../work/personal",
+  "max_attempts": 2,
+  "jobs": [
+    {
+      "member_id": "nowa_huta_20250615_ndbi",
+      "item_id": "S2C_T34UDA_20250615T095047_L2A",
+      "aoi_bbox": [20.06, 50.06, 20.10, 50.09],
+      "product": "ndbi",
+      "plugin": "../extensions/ndbi_product.py",
+      "parameters": {
+        "epsilon": 1e-06,
+        "threshold": 0.0
+      },
+      "preparation": {
+        "resolution_m": 20,
+        "mask_policy": "scl",
+        "excluded_scl": [0, 1, 2, 3, 7, 8, 9, 10, 11]
+      }
+    },
+    {
+      "member_id": "nowa_huta_20250702_ndbi",
+      "item_id": "S2C_T34UDA_20250702T094650_L2A",
+      "aoi_bbox": [20.06, 50.06, 20.10, 50.09],
+      "product": "ndbi",
+      "plugin": "../extensions/ndbi_product.py",
+      "parameters": {
+        "epsilon": 1e-06,
+        "threshold": 0.0
+      },
+      "preparation": {
+        "resolution_m": 20,
+        "mask_policy": "scl",
+        "excluded_scl": [0, 1, 2, 3, 7, 8, 9, 10, 11]
+      }
+    }
+  ]
+}

@@ -1,0 +1,327 @@
+{
+  "batch_id": "batch-afb4da091bc8f484b89664b5c4522b4383eb005fcf6d112fa861f27be39db051",
+  "generated_at": "2026-11-28T20:54:49.474920Z",
+  "members": [
+    {
+      "member_id": "nowa_huta_20250615_ndbi",
+      "request_id": "request-d486ab7fc893ff205d5fa0b9a175600b41b77d83dda4e145ac706582308b9c14",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "attempts": [
+        {
+          "attempt_id": "attempt-8dccf6302aba493286ed2d332326749a",
+          "status": "succeeded",
+          "stage": "complete",
+          "error_code": null,
+          "error_message": null,
+          "log_path": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\logs\\attempt-8dccf6302aba493286ed2d332326749a.jsonl"
+        }
+      ],
+      "result": {
+        "attempt_id": "attempt-8dccf6302aba493286ed2d332326749a",
+        "paths": {
+          "builtup": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\outputs\\attempt-8dccf6302aba493286ed2d332326749a\\builtup.tif",
+          "index": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\outputs\\attempt-8dccf6302aba493286ed2d332326749a\\index.tif",
+          "valid_mask": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\outputs\\attempt-8dccf6302aba493286ed2d332326749a\\valid_mask.tif"
+        },
+        "receipt": {
+          "attempt_id": "attempt-8dccf6302aba493286ed2d332326749a",
+          "contract": "optical-product-v1",
+          "grid": {
+            "aoi_bbox": [
+              20.06,
+              50.06,
+              20.1,
+              50.09
+            ],
+            "crs": "EPSG:32634",
+            "shape": [
+              170,
+              147
+            ],
+            "transform": [
+              20,
+              0,
+              432700,
+              0,
+              -20,
+              5549080
+            ]
+          },
+          "layers": {
+            "builtup": {
+              "filename": "builtup.tif",
+              "sha256": "bbcb125774e8a655c9d86b14b1b8ee31df83d1caa5f3deafe00e49ca17620b3b",
+              "size_bytes": 5288
+            },
+            "index": {
+              "filename": "index.tif",
+              "sha256": "91a46bbd40a2a58d381e0f3c835e8d8066b939be2397c1802562b320222fd422",
+              "size_bytes": 87302
+            },
+            "valid_mask": {
+              "filename": "valid_mask.tif",
+              "sha256": "0f3554f4c18221fe977ff69edb8d43b9fffb3c8e89c8296634f1f3b698289472",
+              "size_bytes": 2807
+            }
+          },
+          "metrics": {
+            "aoi_pixels": 23866,
+            "area_convention": "projected UTM grid area; pixel centers inside AOI",
+            "clear_input_fraction": 0.9718008882929691,
+            "clear_input_pixels": 23193,
+            "cloud_screened": true,
+            "denominator_or_product_rejected_pixels": 0,
+            "excluded_scl": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "grid_pixels": 24990,
+            "mask_policy": "scl",
+            "maximum": 0.4778612554073334,
+            "mean": -0.1871219128370285,
+            "minimum": -0.6420661211013794,
+            "outside_nominal_range": 0,
+            "pixel_area_m2": 400.0,
+            "product_metrics": {
+              "candidate_builtup_area_m2": 1501600.0,
+              "candidate_builtup_fraction": 0.16185918164963567,
+              "candidate_builtup_pixels": 3754,
+              "mean_ndbi": -0.1871219128370285,
+              "observed_area_m2": 9277200.0,
+              "threshold": 0.0
+            },
+            "raw_valid_fraction": 1.0,
+            "raw_valid_pixels": 23866,
+            "reflectance_resampling": "average; require >=0.999 valid source fraction",
+            "scl_counts_in_aoi": {
+              "0": 0,
+              "1": 0,
+              "10": 0,
+              "11": 0,
+              "2": 609,
+              "3": 0,
+              "4": 14257,
+              "5": 8848,
+              "6": 88,
+              "7": 64,
+              "8": 0,
+              "9": 0
+            },
+            "scl_resampling": "nearest",
+            "valid_fraction": 0.9718008882929691,
+            "valid_pixels": 23193
+          },
+          "request_id": "request-d486ab7fc893ff205d5fa0b9a175600b41b77d83dda4e145ac706582308b9c14"
+        },
+        "checked_at": "2026-11-28T20:54:49.455243Z"
+      },
+      "rejected_results": [],
+      "product": "ndbi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          432700,
+          0,
+          -20,
+          5549080
+        ],
+        "shape": [
+          170,
+          147
+        ],
+        "aoi_bbox": [
+          20.06,
+          50.06,
+          20.1,
+          50.09
+        ]
+      },
+      "qc": {
+        "assessment_id": 1,
+        "request_id": "request-d486ab7fc893ff205d5fa0b9a175600b41b77d83dda4e145ac706582308b9c14",
+        "attempt_id": "attempt-8dccf6302aba493286ed2d332326749a",
+        "assessed_at": "2026-11-28T20:54:48.360222Z",
+        "policy_version": "coverage-range-v1",
+        "policy_json": "{\"minimum_valid_fraction\":0.5,\"outside_nominal_fraction_review\":0.02,\"require_cloud_screening\":true}",
+        "outcome": "accepted",
+        "reason": "Meets the recorded automatic coverage and range checks; visual/scientific interpretation still required",
+        "metrics_json": "{\"aoi_pixels\":23866,\"area_convention\":\"projected UTM grid area; pixel centers inside AOI\",\"clear_input_fraction\":0.9718008882929691,\"clear_input_pixels\":23193,\"cloud_screened\":true,\"denominator_or_product_rejected_pixels\":0,\"excluded_scl\":[0,1,2,3,7,8,9,10,11],\"grid_pixels\":24990,\"mask_policy\":\"scl\",\"maximum\":0.4778612554073334,\"mean\":-0.1871219128370285,\"minimum\":-0.6420661211013794,\"outside_nominal_range\":0,\"pixel_area_m2\":400.0,\"product_metrics\":{\"candidate_builtup_area_m2\":1501600.0,\"candidate_builtup_fraction\":0.16185918164963567,\"candidate_builtup_pixels\":3754,\"mean_ndbi\":-0.1871219128370285,\"observed_area_m2\":9277200.0,\"threshold\":0.0},\"raw_valid_fraction\":1.0,\"raw_valid_pixels\":23866,\"reflectance_resampling\":\"average; require >=0.999 valid source fraction\",\"scl_counts_in_aoi\":{\"0\":0,\"1\":0,\"10\":0,\"11\":0,\"2\":609,\"3\":0,\"4\":14257,\"5\":8848,\"6\":88,\"7\":64,\"8\":0,\"9\":0},\"scl_resampling\":\"nearest\",\"valid_fraction\":0.9718008882929691,\"valid_pixels\":23193}"
+      }
+    },
+    {
+      "member_id": "nowa_huta_20250702_ndbi",
+      "request_id": "request-b34d110784827b6d30f88ca04c32be49b7b866cbcd78d25decce9ebcbaba3a7a",
+      "state": "complete",
+      "reason": "All declared outputs were verified against the producing attempt",
+      "attempts_used": 1,
+      "attempts": [
+        {
+          "attempt_id": "attempt-ed886d5b0a8c4ed8b3b50aef9beeba59",
+          "status": "succeeded",
+          "stage": "complete",
+          "error_code": null,
+          "error_message": null,
+          "log_path": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\logs\\attempt-ed886d5b0a8c4ed8b3b50aef9beeba59.jsonl"
+        }
+      ],
+      "result": {
+        "attempt_id": "attempt-ed886d5b0a8c4ed8b3b50aef9beeba59",
+        "paths": {
+          "builtup": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\outputs\\attempt-ed886d5b0a8c4ed8b3b50aef9beeba59\\builtup.tif",
+          "index": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\outputs\\attempt-ed886d5b0a8c4ed8b3b50aef9beeba59\\index.tif",
+          "valid_mask": "C:\\Autmoated_workflows\\lab34\\Automated_Workflows-main\\Automated_Workflows-main\\Labs\\Lab06\\work\\personal\\outputs\\attempt-ed886d5b0a8c4ed8b3b50aef9beeba59\\valid_mask.tif"
+        },
+        "receipt": {
+          "attempt_id": "attempt-ed886d5b0a8c4ed8b3b50aef9beeba59",
+          "contract": "optical-product-v1",
+          "grid": {
+            "aoi_bbox": [
+              20.06,
+              50.06,
+              20.1,
+              50.09
+            ],
+            "crs": "EPSG:32634",
+            "shape": [
+              170,
+              147
+            ],
+            "transform": [
+              20,
+              0,
+              432700,
+              0,
+              -20,
+              5549080
+            ]
+          },
+          "layers": {
+            "builtup": {
+              "filename": "builtup.tif",
+              "sha256": "11035148fa95d9382dfe2cabd707ca4ae8346ca7c0836c157027f87ca9e9ddfe",
+              "size_bytes": 5892
+            },
+            "index": {
+              "filename": "index.tif",
+              "sha256": "a443e0fb2308704a16d39782553ebfa8eaa6d518b9f2c066a445cb80ffafc207",
+              "size_bytes": 88186
+            },
+            "valid_mask": {
+              "filename": "valid_mask.tif",
+              "sha256": "760da72de3f64270755bca073b0ede600abf681050988601f664c22257d0fdf3",
+              "size_bytes": 2829
+            }
+          },
+          "metrics": {
+            "aoi_pixels": 23866,
+            "area_convention": "projected UTM grid area; pixel centers inside AOI",
+            "clear_input_fraction": 0.9751110366211346,
+            "clear_input_pixels": 23272,
+            "cloud_screened": true,
+            "denominator_or_product_rejected_pixels": 0,
+            "excluded_scl": [
+              0,
+              1,
+              2,
+              3,
+              7,
+              8,
+              9,
+              10,
+              11
+            ],
+            "grid_pixels": 24990,
+            "mask_policy": "scl",
+            "maximum": 0.5003964900970459,
+            "mean": -0.14158113300800323,
+            "minimum": -0.4955992102622986,
+            "outside_nominal_range": 0,
+            "pixel_area_m2": 400.0,
+            "product_metrics": {
+              "candidate_builtup_area_m2": 2158800.0,
+              "candidate_builtup_fraction": 0.23190959092471639,
+              "candidate_builtup_pixels": 5397,
+              "mean_ndbi": -0.14158113300800323,
+              "observed_area_m2": 9308800.0,
+              "threshold": 0.0
+            },
+            "raw_valid_fraction": 1.0,
+            "raw_valid_pixels": 23866,
+            "reflectance_resampling": "average; require >=0.999 valid source fraction",
+            "scl_counts_in_aoi": {
+              "0": 0,
+              "1": 0,
+              "10": 0,
+              "11": 0,
+              "2": 550,
+              "3": 0,
+              "4": 13035,
+              "5": 10124,
+              "6": 113,
+              "7": 44,
+              "8": 0,
+              "9": 0
+            },
+            "scl_resampling": "nearest",
+            "valid_fraction": 0.9751110366211346,
+            "valid_pixels": 23272
+          },
+          "request_id": "request-b34d110784827b6d30f88ca04c32be49b7b866cbcd78d25decce9ebcbaba3a7a"
+        },
+        "checked_at": "2026-11-28T20:54:49.474531Z"
+      },
+      "rejected_results": [],
+      "product": "ndbi",
+      "grid": {
+        "crs": "EPSG:32634",
+        "transform": [
+          20,
+          0,
+          432700,
+          0,
+          -20,
+          5549080
+        ],
+        "shape": [
+          170,
+          147
+        ],
+        "aoi_bbox": [
+          20.06,
+          50.06,
+          20.1,
+          50.09
+        ]
+      },
+      "qc": {
+        "assessment_id": 2,
+        "request_id": "request-b34d110784827b6d30f88ca04c32be49b7b866cbcd78d25decce9ebcbaba3a7a",
+        "attempt_id": "attempt-ed886d5b0a8c4ed8b3b50aef9beeba59",
+        "assessed_at": "2026-11-28T20:54:48.381383Z",
+        "policy_version": "coverage-range-v1",
+        "policy_json": "{\"minimum_valid_fraction\":0.5,\"outside_nominal_fraction_review\":0.02,\"require_cloud_screening\":true}",
+        "outcome": "accepted",
+        "reason": "Meets the recorded automatic coverage and range checks; visual/scientific interpretation still required",
+        "metrics_json": "{\"aoi_pixels\":23866,\"area_convention\":\"projected UTM grid area; pixel centers inside AOI\",\"clear_input_fraction\":0.9751110366211346,\"clear_input_pixels\":23272,\"cloud_screened\":true,\"denominator_or_product_rejected_pixels\":0,\"excluded_scl\":[0,1,2,3,7,8,9,10,11],\"grid_pixels\":24990,\"mask_policy\":\"scl\",\"maximum\":0.5003964900970459,\"mean\":-0.14158113300800323,\"minimum\":-0.4955992102622986,\"outside_nominal_range\":0,\"pixel_area_m2\":400.0,\"product_metrics\":{\"candidate_builtup_area_m2\":2158800.0,\"candidate_builtup_fraction\":0.23190959092471639,\"candidate_builtup_pixels\":5397,\"mean_ndbi\":-0.14158113300800323,\"observed_area_m2\":9308800.0,\"threshold\":0.0},\"raw_valid_fraction\":1.0,\"raw_valid_pixels\":23866,\"reflectance_resampling\":\"average; require >=0.999 valid source fraction\",\"scl_counts_in_aoi\":{\"0\":0,\"1\":0,\"10\":0,\"11\":0,\"2\":550,\"3\":0,\"4\":13035,\"5\":10124,\"6\":113,\"7\":44,\"8\":0,\"9\":0},\"scl_resampling\":\"nearest\",\"valid_fraction\":0.9751110366211346,\"valid_pixels\":23272}"
+      }
+    }
+  ],
+  "counts": {
+    "ready": 0,
+    "complete": 2,
+    "blocked": 0,
+    "unresolved": 0,
+    "failed": 0
+  }
+}
